@@ -1486,28 +1486,30 @@ export default function App() {
     page2Text:
       'Desde que llegaste a mi vida, todo tiene un color distinto. Eres ternura en estado puro, fuerza cuando más lo necesito y la alegría más sincera que he conocido jamás.',
     
+
 memories: [
   {
-    image: '/images/recuerdo1.jpeg',
+    image: `${import.meta.env.BASE_URL}images/recuerdo1.jpeg`,
     caption: 'Nuestra primera mirada',
     date: 'El comienzo de todo'
   },
   {
-    image: '/images/recuerdo2.jpeg',
+    image: `${import.meta.env.BASE_URL}images/recuerdo2.jpeg`,
     caption: 'Risas interminables',
     date: 'Momentos mágicos'
   },
   {
-    image: '/images/recuerdo3.jpeg',
+    image: `${import.meta.env.BASE_URL}images/recuerdo3.jpeg`,
     caption: 'Siempre de tu mano',
     date: 'Nuestro lugar favorito'
   },
   {
-    image: '/images/foto-final.jpeg',
+    image: `${import.meta.env.BASE_URL}images/foto-final.jpeg`,
     caption: 'Tú y yo por siempre',
     date: '25 de Julio ❤️'
   }
 ],
+
 
     
 reasons: [
