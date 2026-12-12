@@ -24,6 +24,9 @@ import {
 // Rutas compatibles con Vite y GitHub Pages
 const imagePath = (filename) => `${import.meta.env.BASE_URL}images/${filename}`;
 
+// Imagen exclusiva del rompecabezas: las piezas y la foto final usan esta misma ruta.
+const puzzleImage = imagePath('recuerdo5.jpeg');
+
 /**
  * ============================================================================
  * SINTETIZADOR DE MELODÍA ROMÁNTICA (WEB AUDIO API) + SOPORTE MP3 PERSONALIZADO
@@ -887,7 +890,7 @@ const MusicFloatingBar = ({
  * ============================================================================
  */
 const RomanticPuzzle = ({
-  image = imagePath('recuerdo5.jpeg'),
+  image = puzzleImage,
   onImageClick,
   onBack
 }) => {
@@ -1730,7 +1733,7 @@ reasons: [
                         <div className="relative z-10 flex-1 flex flex-col justify-center px-1 sm:px-4">
                           {isPuzzleOpen && currentPage === 6 ? (
                             <RomanticPuzzle
-                              image={imagePath('recuerdo5.jpeg')}
+                              image={puzzleImage}
                               onImageClick={setPreviewImage}
                               onBack={() => setIsPuzzleOpen(false)}
                             />
