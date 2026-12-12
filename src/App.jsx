@@ -21,6 +21,9 @@ import {
   Gift
 } from 'lucide-react';
 
+// Rutas compatibles con Vite y GitHub Pages
+const imagePath = (filename) => `${import.meta.env.BASE_URL}images/${filename}`;
+
 /**
  * ============================================================================
  * SINTETIZADOR DE MELODÍA ROMÁNTICA (WEB AUDIO API) + SOPORTE MP3 PERSONALIZADO
@@ -884,7 +887,7 @@ const MusicFloatingBar = ({
  * ============================================================================
  */
 const RomanticPuzzle = ({
-  image = '/images/recuerdo5.jpeg',
+  image = imagePath('recuerdo5.jpeg'),
   onImageClick,
   onBack
 }) => {
@@ -1486,30 +1489,28 @@ export default function App() {
     page2Text:
       'Desde que llegaste a mi vida, todo tiene un color distinto. Eres ternura en estado puro, fuerza cuando más lo necesito y la alegría más sincera que he conocido jamás.',
     
-
 memories: [
   {
-    image: `${import.meta.env.BASE_URL}images/recuerdo1.jpeg`,
+    image: imagePath('recuerdo1.jpeg'),
     caption: 'Nuestra primera mirada',
     date: 'El comienzo de todo'
   },
   {
-    image: `${import.meta.env.BASE_URL}images/recuerdo2.jpeg`,
+    image: imagePath('recuerdo2.jpeg'),
     caption: 'Risas interminables',
     date: 'Momentos mágicos'
   },
   {
-    image: `${import.meta.env.BASE_URL}images/recuerdo3.jpeg`,
+    image: imagePath('recuerdo3.jpeg'),
     caption: 'Siempre de tu mano',
     date: 'Nuestro lugar favorito'
   },
   {
-    image: `${import.meta.env.BASE_URL}images/foto-final.jpeg`,
+    image: imagePath('foto-final.jpeg'),
     caption: 'Tú y yo por siempre',
     date: '25 de Julio ❤️'
   }
 ],
-
 
     
 reasons: [
@@ -1729,7 +1730,7 @@ reasons: [
                         <div className="relative z-10 flex-1 flex flex-col justify-center px-1 sm:px-4">
                           {isPuzzleOpen && currentPage === 6 ? (
                             <RomanticPuzzle
-                              image="/images/recuerdo5.jpeg"
+                              image={imagePath('recuerdo5.jpeg')}
                               onImageClick={setPreviewImage}
                               onBack={() => setIsPuzzleOpen(false)}
                             />
