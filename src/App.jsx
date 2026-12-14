@@ -506,7 +506,7 @@ const LoveLockScreen = ({ partnerName, onUnlock }) => {
 
   const affectionateErrors = [
     'Casi, mi vida... intenta con nuestra fecha especial ❤️',
-    'Mmm, ese no es, mi amor. Pista: 25 de julio ✨',
+    'Mmm, ese no es, mi amor. Pista: 25 de junio ✨',
     'Intenta de nuevo, mi princesa... nuestro día especial te espera 💕'
   ];
 
@@ -516,7 +516,7 @@ const LoveLockScreen = ({ partnerName, onUnlock }) => {
 
   const verifyCode = useCallback(
     (code) => {
-      if (code === '2507') {
+      if (code === '2506') {
         setErrorMsg('');
         setIsUnlocking(true);
         setTimeout(() => {
